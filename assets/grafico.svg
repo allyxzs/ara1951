@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="dishes per region">
+<rect width="720" height="340" rx="18" fill="#0b0f17"/>
+<text x="36" y="44" fill="#e8edf5" font-size="22" font-weight="800">ara1951 · dishes per region</text>
+<text x="36" y="106" fill="#c6d2e4" font-size="16">americas</text><rect x="150" y="84" width="322.5" height="30" rx="8" fill="#38bdf8"/><text x="480.5" y="106" fill="#e8edf5" font-size="16" font-weight="700">3</text>
+<text x="36" y="158" fill="#c6d2e4" font-size="16">europe</text><rect x="150" y="136" width="322.5" height="30" rx="8" fill="#38bdf8"/><text x="480.5" y="158" fill="#e8edf5" font-size="16" font-weight="700">3</text>
+<text x="36" y="210" fill="#c6d2e4" font-size="16">asia</text><rect x="150" y="188" width="430" height="30" rx="8" fill="#38bdf8"/><text x="588" y="210" fill="#e8edf5" font-size="16" font-weight="700">4</text>
+<text x="36" y="262" fill="#c6d2e4" font-size="16">africa</text><rect x="150" y="240" width="215" height="30" rx="8" fill="#38bdf8"/><text x="373" y="262" fill="#e8edf5" font-size="16" font-weight="700">2</text>
+</svg>
